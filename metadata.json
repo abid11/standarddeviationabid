@@ -1,0 +1,6 @@
+{
+  "name": "Standard Deviation Calculator — Population & Sample SD Online Free",
+  "description": "Free online standard deviation calculator for population and sample datasets with variance, mean, empirical rule ranges, bell curve chart, and step-by-step table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

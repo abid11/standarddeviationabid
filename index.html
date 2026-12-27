@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Standard Deviation Calculator — Population &amp; Sample SD Online Free</title>
+    <meta
+      name="description"
+      content="Calculate population and sample standard deviation, variance, mean, median, CV, standard error, and ±1/2/3 SD ranges online free with step-by-step math and a live bell curve."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://standarddeviationabid.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F4C81'/%3E%3Cpath d='M4 24c4 0 5.5-2 7.5-9.5C12.8 9.7 14.3 7 16 7s3.2 2.7 4.5 7.5C22.5 22 24 24 28 24' fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Standard Deviation Calculator" />
+    <meta property="og:title" content="Standard Deviation Calculator — Population &amp; Sample SD Online Free" />
+    <meta
+      property="og:description"
+      content="Free client-side calculator for population and sample standard deviation, variance, empirical rule ranges, interactive bell curve, and step-by-step deviation table."
+    />
+    <meta property="og:url" content="https://standarddeviationabid.vercel.app/" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Standard Deviation Calculator — Population &amp; Sample SD Online Free" />
+    <meta
+      name="twitter:description"
+      content="Free online population and sample standard deviation calculator with live bell curve, step-by-step table, variance, CV, and standard error."
+    />
+
+    <!-- Fonts: Bricolage Grotesque (display), Plus Jakarta Sans (body), IBM Plex Mono (tabular math/data) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Base Structured Data (synced dynamically per route in client) -->
+    <script id="sd-jsonld-primary" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Standard Deviation Calculator — Population & Sample SD Online Free",
+            "url": "https://standarddeviationabid.vercel.app/",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript. Runs entirely inside the browser.",
+            "description": "Free online calculator that computes population and sample standard deviation, variance, mean, median, range, coefficient of variation, standard error, empirical rule ranges, and step-by-step deviations with an interactive bell curve chart.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the difference between population and sample standard deviation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Population standard deviation (σ) divides the sum of squared deviations by N because you have every member of the group. Sample standard deviation (s) divides by n − 1 (Bessel's correction) to produce an unbiased estimate of the population variance from a subset of data."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why does sample standard deviation divide by n − 1 instead of n?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Because the sample mean is computed from the same data, sample values tend to sit slightly closer to their own mean than to the true population mean. Dividing by n − 1 corrects this downward bias so the variance estimate averages out to the true population variance across repeated samples."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I test if the calculator is accurate?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Enter the classic dataset 2, 4, 4, 4, 5, 5, 7, 9. The mean is 5, the sum of squared deviations is 32, population variance is 4, population standard deviation is 2, sample variance is approximately 4.571429, and sample standard deviation is approximately 2.138090."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can standard deviation be negative or zero?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Standard deviation can never be negative because it is the square root of squared deviations. It equals zero only when every value in the dataset is identical, meaning there is no spread around the mean."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does ±1, ±2, and ±3 standard deviations mean?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "For roughly bell-shaped (normal) distributions, the Empirical Rule states that about 68.3% of values fall within ±1 SD of the mean, 95.4% within ±2 SD, and 99.7% within ±3 SD."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my data uploaded to a server when I use this calculator?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Every calculation runs locally inside your browser using JavaScript. Optional calculation history and cookie preferences are stored strictly in your browser's localStorage and never leave your device."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#0F4C81]/15 selection:text-[#0F4C81]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

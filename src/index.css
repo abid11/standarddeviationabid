@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-ink: #0f172a;
+  --color-ink-secondary: #475569;
+  --color-ink-muted: #64748b;
+  --color-hairline: #e2e8f0;
+  --color-hairline-strong: #cbd5e1;
+  --color-accent: #0f4c81;
+  --color-accent-hover: #0b3a63;
+  --color-sample: #0d9488;
+  --color-alert: #b91c1c;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0f4c81;
+    outline-offset: 2px;
+  }
+}
+
+.math-symbol {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.prose-editorial p {
+  line-height: 1.72;
+  color: #334155;
+  margin-bottom: 1.15rem;
+}
+
+.prose-editorial h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.28;
+  font-weight: 700;
+  color: #0f172a;
+  margin-top: 2.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.prose-editorial h3 {
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 1.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.prose-editorial ul,
+.prose-editorial ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.35rem;
+  color: #334155;
+}
+
+.prose-editorial ul {
+  list-style-type: disc;
+}
+
+.prose-editorial ol {
+  list-style-type: decimal;
+}
+
+.prose-editorial li {
+  line-height: 1.65;
+  margin-bottom: 0.45rem;
+}
+
+.prose-editorial a {
+  color: #0f4c81;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.prose-editorial a:hover {
+  color: #0b3a63;
+}
+
+.prose-editorial code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 0.125rem 0.35rem;
+  border-radius: 0.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
